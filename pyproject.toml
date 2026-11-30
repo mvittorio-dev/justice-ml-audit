@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "justice-ml-audit"
+version = "0.1.0"
+description = "Crime-hotspot forecasting and risk-tool auditing for criminal justice: PAI/PEI metrics, feedback-loop simulation and group fairness diagnostics"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Michele Vittorio"}]
+requires-python = ">=3.10"
+keywords = ["criminal-justice", "predictive-policing", "algorithmic-fairness", "hotspot-analysis", "risk-assessment", "responsible-ai", "audit", "spatial-statistics"]
+dependencies = [
+  "numpy>=1.24",
+  "pandas>=2.0",
+  "scipy>=1.10",
+  "scikit-learn>=1.3",
+  "matplotlib>=3.7"
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+geo = [
+  
+]
+
+[project.urls]
+Homepage = "https://github.com/micvittorio-unh/justice-ml-audit"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
