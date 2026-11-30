@@ -63,12 +63,13 @@ Recorded crime measures **police activity as well as crime**. Treat hotspot outp
 
 ## References
 
-- Chainey, S., Tompson, L., & Uhlig, S. (2008). The utility of hotspot mapping for predicting spatial patterns of crime. *Security Journal*, 21.
-- Lum, K., & Isaac, W. (2016). To predict and serve? *Significance*, 13(5).
-- Ensign, D. et al. (2018). Runaway feedback loops in predictive policing. *FAT\* / PMLR* 81.
-- Chouldechova, A. (2017). Fair prediction with disparate impact. *Big Data*, 5(2).
-- Kleinberg, J., Mullainathan, S., & Raghavan, M. (2016). Inherent trade-offs in the fair determination of risk scores. *arXiv:1609.05807*.
-- Weisburd, D. (2015). The law of crime concentration and the criminology of place. *Criminology*, 53(2).
+- Chainey, S., Tompson, L., & Uhlig, S. (2008). The utility of hotspot mapping for predicting spatial patterns of crime. *Security Journal*, 21(1–2), 4–28. https://doi.org/10.1057/palgrave.sj.8350066
+- Hunt, J. M. (2016). *Do crime hot spots move? Exploring the effects of the modifiable areal unit problem and modifiable temporal unit problem on crime hot spot stability* (Doctoral dissertation, American University; NCJ 250376). (Introduces the Prediction Efficiency Index.)
+- Lum, K., & Isaac, W. (2016). To predict and serve? *Significance*, 13(5), 14–19. https://doi.org/10.1111/j.1740-9713.2016.00960.x
+- Ensign, D., Friedler, S. A., Neville, S., Scheidegger, C., & Venkatasubramanian, S. (2018). Runaway feedback loops in predictive policing. *Proceedings of the 1st Conference on Fairness, Accountability and Transparency*, PMLR 81, 160–171.
+- Chouldechova, A. (2017). Fair prediction with disparate impact: A study of bias in recidivism prediction instruments. *Big Data*, 5(2), 153–163. https://doi.org/10.1089/big.2016.0047
+- Kleinberg, J., Mullainathan, S., & Raghavan, M. (2017). Inherent trade-offs in the fair determination of risk scores. In *8th Innovations in Theoretical Computer Science Conference (ITCS 2017)*, LIPIcs 67, 43:1–43:23. https://doi.org/10.4230/LIPIcs.ITCS.2017.43
+- Weisburd, D. (2015). The law of crime concentration and the criminology of place. *Criminology*, 53(2), 133–157. https://doi.org/10.1111/1745-9125.12070
 
 ## Citation and license
 
