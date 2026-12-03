@@ -26,7 +26,7 @@ geo = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/micvittorio-unh/justice-ml-audit"
+Homepage = "https://github.com/mvittorio-dev/justice-ml-audit"
 
 [tool.setuptools.packages.find]
 where = ["src"]

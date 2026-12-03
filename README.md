@@ -2,7 +2,7 @@
 
 **Evaluate and audit machine learning in criminal justice: hotspot forecasting with standard PAI/PEI metrics, a simulation of the predictive-policing feedback loop (with a correction), and group-fairness diagnostics for risk-assessment tools.**
 
-![CI](https://github.com/micvittorio-unh/justice-ml-audit/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/mvittorio-dev/justice-ml-audit/actions/workflows/ci.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 
 ![demo](docs/figures/justice_audit.png)
@@ -76,4 +76,4 @@ Recorded crime measures **police activity as well as crime**. Treat hotspot outp
 See [`CITATION.cff`](CITATION.cff). MIT-licensed.
 
 ---
-Developed by **Michele Vittorio**, Center for Analytics, University of New Haven.
+Developed by **Michele Vittorio**.
