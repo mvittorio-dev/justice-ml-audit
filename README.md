@@ -61,6 +61,32 @@ group_metrics(df.two_year_recid, df.decile_score / 10, df.race, threshold=0.5)
 
 Recorded crime measures police activity as well as crime. Treat hotspot outputs as inputs to problem-oriented, place-based prevention (lighting, environmental design, services), not as a justification for person-based targeting. Fairness metrics are diagnostics. Which trade-off is acceptable is a policy and legal decision for accountable people, not a modelling choice.
 
+## Maps and GIS files
+
+`python examples/gis_outputs.py` writes the results as standard GIS files and draws the map below. Copies are in [`docs/sample_outputs/`](docs/sample_outputs/) (synthetic city on a 150 m grid, placed in UTM zone 18N).
+
+![map](docs/figures/hotspot_map.png)
+
+| File | Contents |
+|---|---|
+| [`hotspots.tif`](docs/sample_outputs/hotspots.tif) | bands: kde_52wk_forecast, last_week_count, next_week_count |
+| [`hotspot_cells.gpkg`](docs/sample_outputs/hotspot_cells.gpkg) | the top 5% of cells by the KDE forecast, with the counts that followed |
+
+The GeoTIFFs are tiled and compressed, with overviews and named bands. GeoPackages can hold several layers. Both open directly in ArcGIS Pro (Add Data, or drag into the map), QGIS (Layer > Add Layer, or drag and drop) and GeoLibre, and in Python:
+
+```python
+import rasterio
+with rasterio.open("docs/sample_outputs/hotspots.tif") as src:
+    print(src.crs, src.descriptions)
+    band1 = src.read(1)
+
+import geopandas as gpd
+print(gpd.list_layers("docs/sample_outputs/hotspot_cells.gpkg"))
+gdf = gpd.read_file("docs/sample_outputs/hotspot_cells.gpkg")
+```
+
+The writers are in `justiceaudit.geoout` (`write_geotiff`, `write_vector`, `polygons_from_labels`), so you can produce the same outputs from your own data. They need `pip install ".[gis]"` (rasterio, geopandas, pyarrow).
+
 ## References
 
 - Chainey, S., Tompson, L., & Uhlig, S. (2008). The utility of hotspot mapping for predicting spatial patterns of crime. *Security Journal*, 21(1–2), 4–28. https://doi.org/10.1057/palgrave.sj.8350066
