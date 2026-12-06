@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "justice-ml-audit"
 version = "0.1.0"
-description = "Crime-hotspot forecasting and risk-tool auditing for criminal justice: PAI/PEI metrics, feedback-loop simulation and group fairness diagnostics"
+description = "Audit ML in criminal justice: hotspot forecasts scored with PAI/PEI, a predictive-policing feedback-loop simulation, and fairness checks for risk tools"
 readme = "README.md"
 license = {text = "MIT"}
 authors = [{name = "Michele Vittorio"}]
