@@ -87,6 +87,10 @@ gdf = gpd.read_file("docs/sample_outputs/hotspot_cells.gpkg")
 
 The writers are in `justiceaudit.geoout` (`write_geotiff`, `write_vector`, `polygons_from_labels`), so you can produce the same outputs from your own data. They need `pip install ".[gis]"` (rasterio, geopandas, pyarrow).
 
+## Learning with this repo
+
+If you are studying machine learning in criminal justice, this repo doubles as a course module: hotspot metrics, feedback loops and how to correct them, and the fairness trade-offs every risk tool faces. The questions and exercises are in [LEARNING.md](LEARNING.md), with answer sketches you can open after trying them. Corrections and better answers are welcome.
+
 ## References
 
 - Chainey, S., Tompson, L., & Uhlig, S. (2008). The utility of hotspot mapping for predicting spatial patterns of crime. *Security Journal*, 21(1–2), 4–28. https://doi.org/10.1057/palgrave.sj.8350066
